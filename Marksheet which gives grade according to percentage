@@ -1,0 +1,59 @@
+#include <iostream> 
+using namespace std; 
+#include <iostream>
+using namespace std;
+
+int main() {
+
+    int physics, chemistry, maths, computer,biology;
+    float percentage, total;
+    char grade;
+
+    cout << "enter your marks (out of 100)in" << endl;
+
+    cout << "physics" << endl;
+    cin >> physics;
+
+    cout << "chemistry" << endl;
+    cin >> chemistry;
+
+    cout << "maths" << endl;
+    cin >> maths;
+    
+
+    cout << "computer" << endl;
+    cin >> computer;
+    cout << "biology" << endl;
+    cin >> biology;
+    
+
+    total = maths + physics + computer + chemistry+biology;
+    percentage = (total / 500.0) * 100;
+    cout << "total = " << total << endl;
+    cout << "percentage = " << percentage << endl;
+
+    if (percentage >=90)
+    {
+        cout << "A grade" << endl;
+    }
+    else if (percentage >= 80)
+        {
+            cout << "B grade" << endl;
+        }
+        else if (percentage >= 70)
+            {
+                cout << "C grade" << endl;
+            }
+            else if (percentage >= 60)
+            {
+                cout << "D grade" << endl;
+            }
+             
+        else if (percentage >= 40)
+            {
+                cout << "E grade" << endl;
+            }
+            else cout << "failed" << endl;
+            return 0;
+
+}
